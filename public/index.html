@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskTracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>TaskTracker</h1>
+
+    <section class="add-task">
+      <h2>Add Task</h2>
+      <form id="task-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Task name">
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="e.g. Engineering">
+          </div>
+          <div class="form-group">
+            <label for="estimatedTime">Est. Time</label>
+            <input type="text" id="estimatedTime" name="estimatedTime" placeholder="e.g. 2h">
+          </div>
+          <div class="form-group">
+            <label for="dueBy">Due By</label>
+            <input type="date" id="dueBy" name="dueBy">
+          </div>
+        </div>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section class="progress-section">
+      <div class="progress-label" id="progress-label">0 / 0 tasks completed — 0%</div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+      </div>
+    </section>
+
+    <section class="task-list">
+      <div class="task-list-header">
+        <h2>Tasks</h2>
+        <button id="clear-all" class="btn-danger">Clear All</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Est. Time</th>
+            <th>Due By</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="task-tbody"></tbody>
+      </table>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
